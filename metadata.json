@@ -1,0 +1,5 @@
+{
+  "name": "Nautical Signal Cipher",
+  "description": "Convert text messages into nautical signal flags for code cipher games. Generate and download flag-based secret messages.",
+  "requestFramePermissions": []
+}
